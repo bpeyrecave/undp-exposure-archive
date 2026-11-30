@@ -1,12 +1,12 @@
 # Collection report
 
-Updated: 2026-11-29T13:29:49+00:00
+Updated: 2026-11-30T15:35:01+00:00
 
 - Accounts checked: 34
-- Stories in archive: 2309
-- Photos in archive: 5422
+- Stories in archive: 2310
+- Photos in archive: 5423
 - Stories with their full photo set: 228 (collected by hand: 228)
-- Stories with cover photo only (story page not accessible): 2081
+- Stories with cover photo only (story page not accessible): 2082
 - Translations / duplicates removed: 720
 
 ## Accounts
@@ -37,7 +37,7 @@ Updated: 2026-11-29T13:29:49+00:00
 | [PNUD Perú](https://pnudperu.exposure.co/) | no public stories | 0 | 0 | 0 | 0 | The site's sitemap lists no stories (they may be unlisted, reachable only by direct link). |
 | [UNDP South Sudan](https://undpsouthsudan.exposure.co/) | ok | 13 | 0 | 13 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; wrestlers-use-their-passion-for-the-sport-to-promote-peace-this-national-unity-day: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [UNDP Sri Lanka](https://undpsrilanka.exposure.co/) | ok | 244 | 23 | 221 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [UNDP Sudan](https://undpsudan.exposure.co/) | ok | 21 | 7 | 14 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [UNDP Sudan](https://undpsudan.exposure.co/) | ok | 22 | 7 | 15 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Türkiye](https://undpturkiye.exposure.co/) | ok | 232 | 4 | 228 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Ukraine](https://undpukraine.exposure.co/) | ok | 263 | 38 | 225 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Yemen](https://undpyemen.exposure.co/) | ok | 95 | 2 | 93 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; yemeni-grapes-ar: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
