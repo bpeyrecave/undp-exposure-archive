@@ -1,12 +1,12 @@
 # Collection report
 
-Updated: 2026-11-30T15:35:01+00:00
+Updated: 2026-12-01T22:44:51+00:00
 
 - Accounts checked: 34
-- Stories in archive: 2310
-- Photos in archive: 5423
+- Stories in archive: 2311
+- Photos in archive: 5424
 - Stories with their full photo set: 228 (collected by hand: 228)
-- Stories with cover photo only (story page not accessible): 2082
+- Stories with cover photo only (story page not accessible): 2083
 - Translations / duplicates removed: 720
 
 ## Accounts
@@ -45,7 +45,7 @@ Updated: 2026-11-30T15:35:01+00:00
 | [UNDP Asia and the Pacific](https://undpasiapac.exposure.co/) | ok | 32 | 1 | 31 | 3 | world-tsunami-awareness-day-2025-preparedness-saves-lives: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped.; Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; for-the-love-of-peat-and-peaks: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [PNUD América Latina y el Caribe](https://undplac.exposure.co/) | ok | 114 | 1 | 113 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Climate](https://undp-climate.exposure.co/) | ok | 340 | 0 | 340 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [UNDP Planet](https://undp-nature.exposure.co/) | ok | 329 | 50 | 279 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [UNDP Planet](https://undp-nature.exposure.co/) | ok | 330 | 50 | 280 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Accelerator Labs](https://undpacceleratorlabs.exposure.co/) | ok | 3 | 0 | 3 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 
 ## Translations / duplicates removed
@@ -752,8 +752,8 @@ Updated: 2026-11-30T15:35:01+00:00
 | [Велотуризм для всіх](https://undp-nature.exposure.co/post-4986405) | https://undp-nature.exposure.co/cycling-for-all |
 | [UN ENFOQUE REVOLUCIONARIO](https://undp-nature.exposure.co/un-enfoque-revolucionario) | https://undp-nature.exposure.co/a-revolutionary-approach |
 | [Une approche révolutionnaire](https://undp-nature.exposure.co/une-approche-revolutionnaire) | https://undp-nature.exposure.co/a-revolutionary-approach |
-| [Una nueva vida](https://undp-nature.exposure.co/una-nueva-vida) | https://undp-nature.exposure.co/changing-lives |
 | [Changer des vies](https://undp-nature.exposure.co/changer-des-vies) | https://undp-nature.exposure.co/changing-lives |
+| [Una nueva vida](https://undp-nature.exposure.co/una-nueva-vida) | https://undp-nature.exposure.co/changing-lives |
 | [Salvar a los rinocerontes](https://undp-nature.exposure.co/salvar-a-los-rinocerontes) | https://undp-nature.exposure.co/results-for-rhinos |
 | [Matokeo ya  Vifaru](https://undp-nature.exposure.co/matokeo-ya-vifaru) | https://undp-nature.exposure.co/results-for-rhinos |
 | [Sauver les rhinos](https://undp-nature.exposure.co/sauver-les-rhinos) | https://undp-nature.exposure.co/results-for-rhinos |

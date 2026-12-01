@@ -1,11 +1,11 @@
 {
- "updated": "2026-11-30T15:35:01+00:00",
+ "updated": "2026-12-01T22:44:51+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2310,
-  "photos": 5423,
+  "stories": 2311,
+  "photos": 5424,
   "fullPhotoSets": 228,
-  "coverOnly": 2082,
+  "coverOnly": 2083,
   "duplicatesRemoved": 720,
   "collectedByHand": 228
  },
@@ -465,9 +465,9 @@
    "office": "UNDP Planet",
    "url": "https://undp-nature.exposure.co/",
    "status": "ok",
-   "stories": 329,
+   "stories": 330,
    "fullPhotoSets": 50,
-   "coverOnly": 279,
+   "coverOnly": 280,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -4690,15 +4690,15 @@
    "keptInstead": "https://undp-nature.exposure.co/a-revolutionary-approach"
   },
   {
-   "id": "undp-nature/una-nueva-vida",
-   "title": "Una nueva vida",
-   "url": "https://undp-nature.exposure.co/una-nueva-vida",
-   "keptInstead": "https://undp-nature.exposure.co/changing-lives"
-  },
-  {
    "id": "undp-nature/changer-des-vies",
    "title": "Changer des vies",
    "url": "https://undp-nature.exposure.co/changer-des-vies",
+   "keptInstead": "https://undp-nature.exposure.co/changing-lives"
+  },
+  {
+   "id": "undp-nature/una-nueva-vida",
+   "title": "Una nueva vida",
+   "url": "https://undp-nature.exposure.co/una-nueva-vida",
    "keptInstead": "https://undp-nature.exposure.co/changing-lives"
   },
   {
