@@ -1,13 +1,13 @@
 # Collection report
 
-Updated: 2026-12-01T22:44:51+00:00
+Updated: 2026-12-03T03:55:25+00:00
 
 - Accounts checked: 34
-- Stories in archive: 2311
-- Photos in archive: 5424
+- Stories in archive: 2313
+- Photos in archive: 5426
 - Stories with their full photo set: 228 (collected by hand: 228)
-- Stories with cover photo only (story page not accessible): 2083
-- Translations / duplicates removed: 720
+- Stories with cover photo only (story page not accessible): 2085
+- Translations / duplicates removed: 723
 
 ## Accounts
 
@@ -39,13 +39,13 @@ Updated: 2026-12-01T22:44:51+00:00
 | [UNDP Sri Lanka](https://undpsrilanka.exposure.co/) | ok | 244 | 23 | 221 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Sudan](https://undpsudan.exposure.co/) | ok | 22 | 7 | 15 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Türkiye](https://undpturkiye.exposure.co/) | ok | 232 | 4 | 228 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [UNDP Ukraine](https://undpukraine.exposure.co/) | ok | 263 | 38 | 225 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [UNDP Ukraine](https://undpukraine.exposure.co/) | ok | 265 | 38 | 227 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Yemen](https://undpyemen.exposure.co/) | ok | 95 | 2 | 93 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; yemeni-grapes-ar: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [UNDP Zambia](https://undpinzambia.exposure.co/) | ok | 31 | 8 | 23 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Asia and the Pacific](https://undpasiapac.exposure.co/) | ok | 32 | 1 | 31 | 3 | world-tsunami-awareness-day-2025-preparedness-saves-lives: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped.; Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; for-the-love-of-peat-and-peaks: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [PNUD América Latina y el Caribe](https://undplac.exposure.co/) | ok | 114 | 1 | 113 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Climate](https://undp-climate.exposure.co/) | ok | 340 | 0 | 340 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [UNDP Planet](https://undp-nature.exposure.co/) | ok | 330 | 50 | 280 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [UNDP Planet](https://undp-nature.exposure.co/) | ok | 333 | 50 | 283 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Accelerator Labs](https://undpacceleratorlabs.exposure.co/) | ok | 3 | 0 | 3 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 
 ## Translations / duplicates removed
@@ -351,6 +351,7 @@ Updated: 2026-12-01T22:44:51+00:00
 | [GERÇEK HAZİNEYİ KORUMAK](https://undpturkiye.exposure.co/gercek-hazineyi-korumak) | https://undpturkiye.exposure.co/guarding-the-real-treasure |
 | [İYİMSERLİĞİ SÜRDÜRMEK: BİR ENTEGRASYON ÖYKÜSÜ](https://undpturkiye.exposure.co/iyimserligi-suerduermek-bir-entegrasyon-oeykuesue) | https://undpturkiye.exposure.co/holding-optimism-a-story-of-integration |
 | [#GivingTuesday ETKİNLİĞİ](https://undpturkiye.exposure.co/givingtuesday-1) | https://undpturkiye.exposure.co/givingtuesday |
+| [«У паліативній медицині часто більше життя, ніж можна уявити»](https://undpukraine.exposure.co/u-paliatyvnii-medytsyni-chasto-bilshe-zhyttia-nizh-mozhna-uiavyty) | https://undpukraine.exposure.co/there-s-often-more-life-in-palliative-medicine-than-one-might-imagine |
 | [«Ми висадили лози там, де ще донедавна були міни»](https://undpukraine.exposure.co/my-vysadyly-lozy-tam-de-shche-donedavna-buly-miny) | https://undpukraine.exposure.co/we-planted-vines-where-there-were-mines-not-long-ago |
 | [«Їдемо до тих, хто найуразливіший»](https://undpukraine.exposure.co/yidemo-do-tykh-khto-naiurazlyvishyi) | https://undpukraine.exposure.co/we-go-to-those-who-are-the-most-vulnerable |
 | [«Вони для нас — герої без зброї»](https://undpukraine.exposure.co/vony-dlia-nas-heroi-bez-zbroi) | https://undpukraine.exposure.co/they-are-heroes-without-weapons-for-us |
@@ -681,6 +682,8 @@ Updated: 2026-12-01T22:44:51+00:00
 | [Azerbaijani Pastoral](https://undp-climate.exposure.co/azerbaijani-pastoral) | https://undp-climate.exposure.co/8e9ef2e894dd80f3f25cc8536f738068 |
 | [Une Pastorale azéri](https://undp-climate.exposure.co/une-pastorale-azeri) | https://undp-climate.exposure.co/8e9ef2e894dd80f3f25cc8536f738068 |
 | [Пастбища Азербайджана](https://undp-climate.exposure.co/post-175286) | https://undp-climate.exposure.co/8e9ef2e894dd80f3f25cc8536f738068 |
+| [Plus que la mobilité](https://undp-nature.exposure.co/plus-que-la-mobilite) | https://undp-nature.exposure.co/more-than-mobility |
+| [Más que movilidad](https://undp-nature.exposure.co/mas-que-movilidad) | https://undp-nature.exposure.co/more-than-mobility |
 | [Хоосон газар устай боллоо](https://undp-nature.exposure.co/post-4992243) | https://undp-nature.exposure.co/from-dust-to-water |
 | [Hilos de cambio](https://undp-nature.exposure.co/hilos-de-cambio) | https://undp-nature.exposure.co/threads-of-change |
 | [ӨӨРЧЛӨЛТИЙН ХЭЛХЭЭС](https://undp-nature.exposure.co/post-4991887) | https://undp-nature.exposure.co/threads-of-change |

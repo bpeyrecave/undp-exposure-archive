@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-01T22:44:51+00:00",
+ "updated": "2026-12-03T03:55:25+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2311,
-  "photos": 5424,
+  "stories": 2313,
+  "photos": 5426,
   "fullPhotoSets": 228,
-  "coverOnly": 2083,
-  "duplicatesRemoved": 720,
+  "coverOnly": 2085,
+  "duplicatesRemoved": 723,
   "collectedByHand": 228
  },
  "sites": [
@@ -379,9 +379,9 @@
    "office": "UNDP Ukraine",
    "url": "https://undpukraine.exposure.co/",
    "status": "ok",
-   "stories": 263,
+   "stories": 265,
    "fullPhotoSets": 38,
-   "coverOnly": 225,
+   "coverOnly": 227,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -465,9 +465,9 @@
    "office": "UNDP Planet",
    "url": "https://undp-nature.exposure.co/",
    "status": "ok",
-   "stories": 330,
+   "stories": 333,
    "fullPhotoSets": 50,
-   "coverOnly": 280,
+   "coverOnly": 283,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -2282,6 +2282,12 @@
    "title": "#GivingTuesday ETKİNLİĞİ",
    "url": "https://undpturkiye.exposure.co/givingtuesday-1",
    "keptInstead": "https://undpturkiye.exposure.co/givingtuesday"
+  },
+  {
+   "id": "undpukraine/u-paliatyvnii-medytsyni-chasto-bilshe-zhyttia-nizh-mozhna-uiavyty",
+   "title": "«У паліативній медицині часто більше життя, ніж можна уявити»",
+   "url": "https://undpukraine.exposure.co/u-paliatyvnii-medytsyni-chasto-bilshe-zhyttia-nizh-mozhna-uiavyty",
+   "keptInstead": "https://undpukraine.exposure.co/there-s-often-more-life-in-palliative-medicine-than-one-might-imagine"
   },
   {
    "id": "undpukraine/my-vysadyly-lozy-tam-de-shche-donedavna-buly-miny",
@@ -4262,6 +4268,18 @@
    "title": "Пастбища Азербайджана",
    "url": "https://undp-climate.exposure.co/post-175286",
    "keptInstead": "https://undp-climate.exposure.co/8e9ef2e894dd80f3f25cc8536f738068"
+  },
+  {
+   "id": "undp-nature/plus-que-la-mobilite",
+   "title": "Plus que la mobilité",
+   "url": "https://undp-nature.exposure.co/plus-que-la-mobilite",
+   "keptInstead": "https://undp-nature.exposure.co/more-than-mobility"
+  },
+  {
+   "id": "undp-nature/mas-que-movilidad",
+   "title": "Más que movilidad",
+   "url": "https://undp-nature.exposure.co/mas-que-movilidad",
+   "keptInstead": "https://undp-nature.exposure.co/more-than-mobility"
   },
   {
    "id": "undp-nature/post-4992243",
