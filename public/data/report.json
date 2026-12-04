@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-03T03:55:25+00:00",
+ "updated": "2026-12-04T05:18:28+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2313,
-  "photos": 5426,
+  "stories": 2315,
+  "photos": 5428,
   "fullPhotoSets": 228,
-  "coverOnly": 2085,
-  "duplicatesRemoved": 723,
+  "coverOnly": 2087,
+  "duplicatesRemoved": 724,
   "collectedByHand": 228
  },
  "sites": [
@@ -212,9 +212,9 @@
    "office": "UNDP Kosovo",
    "url": "https://undpkosovo.exposure.co/",
    "status": "ok",
-   "stories": 142,
+   "stories": 143,
    "fullPhotoSets": 7,
-   "coverOnly": 135,
+   "coverOnly": 136,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -379,9 +379,9 @@
    "office": "UNDP Ukraine",
    "url": "https://undpukraine.exposure.co/",
    "status": "ok",
-   "stories": 265,
+   "stories": 267,
    "fullPhotoSets": 38,
-   "coverOnly": 227,
+   "coverOnly": 229,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -2282,6 +2282,12 @@
    "title": "#GivingTuesday ETKİNLİĞİ",
    "url": "https://undpturkiye.exposure.co/givingtuesday-1",
    "keptInstead": "https://undpturkiye.exposure.co/givingtuesday"
+  },
+  {
+   "id": "undpukraine/inkliuziia-tse-ne-zhalist-yak-pratsiuie-sotsialnyi-prostir-kava-zi-zmistom-na-lvivshchyni",
+   "title": "«Інклюзія — це не жалість»: як працює соціальний простір «Кава зі змістом» на Львівщині",
+   "url": "https://undpukraine.exposure.co/inkliuziia-tse-ne-zhalist-yak-pratsiuie-sotsialnyi-prostir-kava-zi-zmistom-na-lvivshchyni",
+   "keptInstead": "https://undpukraine.exposure.co/inclusion-is-not-pity-inside-coffee-with-meaning-social-cafe-in-lviv-oblast-ukraine"
   },
   {
    "id": "undpukraine/u-paliatyvnii-medytsyni-chasto-bilshe-zhyttia-nizh-mozhna-uiavyty",
