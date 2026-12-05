@@ -1,20 +1,20 @@
 # Collection report
 
-Updated: 2026-12-04T05:18:28+00:00
+Updated: 2026-12-05T13:27:14+00:00
 
 - Accounts checked: 34
-- Stories in archive: 2315
-- Photos in archive: 5428
+- Stories in archive: 2317
+- Photos in archive: 5430
 - Stories with their full photo set: 228 (collected by hand: 228)
-- Stories with cover photo only (story page not accessible): 2087
-- Translations / duplicates removed: 724
+- Stories with cover photo only (story page not accessible): 2089
+- Translations / duplicates removed: 725
 
 ## Accounts
 
 | Account | Status | Stories | Full photo sets | Cover only | Blocked pages | Notes |
 |---|---|---|---|---|---|---|
 | [UNDP Afghanistan](https://undpafghanistan.exposure.co/) | ok | 55 | 14 | 41 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [UNDP Arab States](https://undparabic.exposure.co/) | ok | 114 | 17 | 97 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [UNDP Arab States](https://undparabic.exposure.co/) | ok | 115 | 17 | 98 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Bangladesh](https://bdundp.exposure.co/) | ok | 4 | 4 | 0 | 0 |  |
 | [UNDP Bhutan](https://undp-bhutan.exposure.co/) | ok | 43 | 3 | 40 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [PNUD Bolivia](https://pnudbolivia.exposure.co/) | ok | 40 | 4 | 36 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
@@ -38,7 +38,7 @@ Updated: 2026-12-04T05:18:28+00:00
 | [UNDP South Sudan](https://undpsouthsudan.exposure.co/) | ok | 13 | 0 | 13 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; wrestlers-use-their-passion-for-the-sport-to-promote-peace-this-national-unity-day: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [UNDP Sri Lanka](https://undpsrilanka.exposure.co/) | ok | 244 | 23 | 221 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Sudan](https://undpsudan.exposure.co/) | ok | 22 | 7 | 15 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [UNDP Türkiye](https://undpturkiye.exposure.co/) | ok | 232 | 4 | 228 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [UNDP Türkiye](https://undpturkiye.exposure.co/) | ok | 234 | 4 | 230 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Ukraine](https://undpukraine.exposure.co/) | ok | 267 | 38 | 229 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Yemen](https://undpyemen.exposure.co/) | ok | 95 | 2 | 93 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; yemeni-grapes-ar: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [UNDP Zambia](https://undpinzambia.exposure.co/) | ok | 31 | 8 | 23 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
@@ -250,6 +250,7 @@ Updated: 2026-12-04T05:18:28+00:00
 | [エネルギーはバジュラのコミュニティをどう変革するのか](https://undpnepal.exposure.co/post-3498857) | https://undpnepal.exposure.co/how-energy-is-transforming-communities-in-bajura |
 | [تحقيق أقصى استفادة من التمويل مع استمرار حرب السودان](https://undpsudan.exposure.co/post-4968958) | https://undpsudan.exposure.co/sudan_2years_development_need |
 | [عامان من الحرب: صُورة لِشَعب يُحاوِل النَجاة](https://undpsudan.exposure.co/post-4968471) | https://undpsudan.exposure.co/sudan_2rs_photo_portrait |
+| [ÖĞRENME SINIFIN DIŞINA ÇIKIYOR, FIRSATLAR BÜYÜYOR](https://undpturkiye.exposure.co/ogrenme-sinifin-disina-cikiyor) | https://undpturkiye.exposure.co/learning-steps-outside-the-classroom |
 | [İmalat Sanayİnde Yenİ Bİr Devİr İçİn “İkİz Dönüşümde Eşİtlİk Modelİ”](https://undpturkiye.exposure.co/imalat-sanayinde-yeni-bir-devir-icin-ikiz-doenuesuemde-esitlik-modeli) | https://undpturkiye.exposure.co/the-equality-in-twin-transformation-model-for-a-new-era-in-manufacturing |
 | [TÜRKİYE’DE SÜRDÜRÜLEBİLİR SOĞUTMA](https://undpturkiye.exposure.co/tuerkiyede-suerdueruelebilir-sogutma) | https://undpturkiye.exposure.co/sustainable-cooling-in-tuerkiye |
 | [Bİrgİ’nİn "Bİlİmlİ" Kadınları](https://undpturkiye.exposure.co/birginin-bilimli-kadinlari) | https://undpturkiye.exposure.co/the-knowledgeable-women-of-birgi |
@@ -756,8 +757,8 @@ Updated: 2026-12-04T05:18:28+00:00
 | [Велотуризм для всіх](https://undp-nature.exposure.co/post-4986405) | https://undp-nature.exposure.co/cycling-for-all |
 | [UN ENFOQUE REVOLUCIONARIO](https://undp-nature.exposure.co/un-enfoque-revolucionario) | https://undp-nature.exposure.co/a-revolutionary-approach |
 | [Une approche révolutionnaire](https://undp-nature.exposure.co/une-approche-revolutionnaire) | https://undp-nature.exposure.co/a-revolutionary-approach |
-| [Changer des vies](https://undp-nature.exposure.co/changer-des-vies) | https://undp-nature.exposure.co/changing-lives |
 | [Una nueva vida](https://undp-nature.exposure.co/una-nueva-vida) | https://undp-nature.exposure.co/changing-lives |
+| [Changer des vies](https://undp-nature.exposure.co/changer-des-vies) | https://undp-nature.exposure.co/changing-lives |
 | [Salvar a los rinocerontes](https://undp-nature.exposure.co/salvar-a-los-rinocerontes) | https://undp-nature.exposure.co/results-for-rhinos |
 | [Matokeo ya  Vifaru](https://undp-nature.exposure.co/matokeo-ya-vifaru) | https://undp-nature.exposure.co/results-for-rhinos |
 | [Sauver les rhinos](https://undp-nature.exposure.co/sauver-les-rhinos) | https://undp-nature.exposure.co/results-for-rhinos |

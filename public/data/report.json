@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-04T05:18:28+00:00",
+ "updated": "2026-12-05T13:27:14+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2315,
-  "photos": 5428,
+  "stories": 2317,
+  "photos": 5430,
   "fullPhotoSets": 228,
-  "coverOnly": 2087,
-  "duplicatesRemoved": 724,
+  "coverOnly": 2089,
+  "duplicatesRemoved": 725,
   "collectedByHand": 228
  },
  "sites": [
@@ -29,9 +29,9 @@
    "office": "UNDP Arab States",
    "url": "https://undparabic.exposure.co/",
    "status": "ok",
-   "stories": 114,
+   "stories": 115,
    "fullPhotoSets": 17,
-   "coverOnly": 97,
+   "coverOnly": 98,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -365,9 +365,9 @@
    "office": "UNDP Türkiye",
    "url": "https://undpturkiye.exposure.co/",
    "status": "ok",
-   "stories": 232,
+   "stories": 234,
    "fullPhotoSets": 4,
-   "coverOnly": 228,
+   "coverOnly": 230,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -1676,6 +1676,12 @@
    "title": "عامان من الحرب: صُورة لِشَعب يُحاوِل النَجاة",
    "url": "https://undpsudan.exposure.co/post-4968471",
    "keptInstead": "https://undpsudan.exposure.co/sudan_2rs_photo_portrait"
+  },
+  {
+   "id": "undpturkiye/ogrenme-sinifin-disina-cikiyor",
+   "title": "ÖĞRENME SINIFIN DIŞINA ÇIKIYOR, FIRSATLAR BÜYÜYOR",
+   "url": "https://undpturkiye.exposure.co/ogrenme-sinifin-disina-cikiyor",
+   "keptInstead": "https://undpturkiye.exposure.co/learning-steps-outside-the-classroom"
   },
   {
    "id": "undpturkiye/imalat-sanayinde-yeni-bir-devir-icin-ikiz-doenuesuemde-esitlik-modeli",
@@ -4714,15 +4720,15 @@
    "keptInstead": "https://undp-nature.exposure.co/a-revolutionary-approach"
   },
   {
-   "id": "undp-nature/changer-des-vies",
-   "title": "Changer des vies",
-   "url": "https://undp-nature.exposure.co/changer-des-vies",
-   "keptInstead": "https://undp-nature.exposure.co/changing-lives"
-  },
-  {
    "id": "undp-nature/una-nueva-vida",
    "title": "Una nueva vida",
    "url": "https://undp-nature.exposure.co/una-nueva-vida",
+   "keptInstead": "https://undp-nature.exposure.co/changing-lives"
+  },
+  {
+   "id": "undp-nature/changer-des-vies",
+   "title": "Changer des vies",
+   "url": "https://undp-nature.exposure.co/changer-des-vies",
    "keptInstead": "https://undp-nature.exposure.co/changing-lives"
   },
   {
