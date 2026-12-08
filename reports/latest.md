@@ -1,13 +1,13 @@
 # Collection report
 
-Updated: 2026-12-07T15:31:07+00:00
+Updated: 2026-12-08T15:35:54+00:00
 
 - Accounts checked: 34
-- Stories in archive: 2317
-- Photos in archive: 5430
+- Stories in archive: 2318
+- Photos in archive: 5431
 - Stories with their full photo set: 228 (collected by hand: 228)
-- Stories with cover photo only (story page not accessible): 2089
-- Translations / duplicates removed: 725
+- Stories with cover photo only (story page not accessible): 2090
+- Translations / duplicates removed: 726
 
 ## Accounts
 
@@ -38,7 +38,7 @@ Updated: 2026-12-07T15:31:07+00:00
 | [UNDP South Sudan](https://undpsouthsudan.exposure.co/) | ok | 13 | 0 | 13 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; wrestlers-use-their-passion-for-the-sport-to-promote-peace-this-national-unity-day: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [UNDP Sri Lanka](https://undpsrilanka.exposure.co/) | ok | 244 | 23 | 221 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Sudan](https://undpsudan.exposure.co/) | ok | 22 | 7 | 15 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [UNDP Türkiye](https://undpturkiye.exposure.co/) | ok | 234 | 4 | 230 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [UNDP Türkiye](https://undpturkiye.exposure.co/) | ok | 236 | 4 | 232 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Ukraine](https://undpukraine.exposure.co/) | ok | 267 | 38 | 229 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Yemen](https://undpyemen.exposure.co/) | ok | 95 | 2 | 93 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; yemeni-grapes-ar: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [UNDP Zambia](https://undpinzambia.exposure.co/) | ok | 31 | 8 | 23 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
@@ -250,6 +250,7 @@ Updated: 2026-12-07T15:31:07+00:00
 | [エネルギーはバジュラのコミュニティをどう変革するのか](https://undpnepal.exposure.co/post-3498857) | https://undpnepal.exposure.co/how-energy-is-transforming-communities-in-bajura |
 | [تحقيق أقصى استفادة من التمويل مع استمرار حرب السودان](https://undpsudan.exposure.co/post-4968958) | https://undpsudan.exposure.co/sudan_2years_development_need |
 | [عامان من الحرب: صُورة لِشَعب يُحاوِل النَجاة](https://undpsudan.exposure.co/post-4968471) | https://undpsudan.exposure.co/sudan_2rs_photo_portrait |
+| [SANAYİYİ ŞEKİLLENDİREN KADINLARLA DAHA YEŞİL, DİJİTAL VE EŞİT BİR GELECEK KURMAK MÜMKÜN!](https://undpturkiye.exposure.co/sanayiyi-sekillendiren-kadinlarla-daha-yesil-dijital-ve-esit-bir-gelecek-kurmak-muemkuen) | https://undpturkiye.exposure.co/a-greener-more-digital-and-equal-future-is-possible-with-women-shaping-industry |
 | [ÖĞRENME SINIFIN DIŞINA ÇIKIYOR, FIRSATLAR BÜYÜYOR](https://undpturkiye.exposure.co/ogrenme-sinifin-disina-cikiyor) | https://undpturkiye.exposure.co/learning-steps-outside-the-classroom |
 | [İmalat Sanayİnde Yenİ Bİr Devİr İçİn “İkİz Dönüşümde Eşİtlİk Modelİ”](https://undpturkiye.exposure.co/imalat-sanayinde-yeni-bir-devir-icin-ikiz-doenuesuemde-esitlik-modeli) | https://undpturkiye.exposure.co/the-equality-in-twin-transformation-model-for-a-new-era-in-manufacturing |
 | [TÜRKİYE’DE SÜRDÜRÜLEBİLİR SOĞUTMA](https://undpturkiye.exposure.co/tuerkiyede-suerdueruelebilir-sogutma) | https://undpturkiye.exposure.co/sustainable-cooling-in-tuerkiye |

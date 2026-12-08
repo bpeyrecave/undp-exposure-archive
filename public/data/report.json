@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T15:31:07+00:00",
+ "updated": "2026-12-08T15:35:54+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2317,
-  "photos": 5430,
+  "stories": 2318,
+  "photos": 5431,
   "fullPhotoSets": 228,
-  "coverOnly": 2089,
-  "duplicatesRemoved": 725,
+  "coverOnly": 2090,
+  "duplicatesRemoved": 726,
   "collectedByHand": 228
  },
  "sites": [
@@ -365,9 +365,9 @@
    "office": "UNDP Türkiye",
    "url": "https://undpturkiye.exposure.co/",
    "status": "ok",
-   "stories": 234,
+   "stories": 236,
    "fullPhotoSets": 4,
-   "coverOnly": 230,
+   "coverOnly": 232,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -1676,6 +1676,12 @@
    "title": "عامان من الحرب: صُورة لِشَعب يُحاوِل النَجاة",
    "url": "https://undpsudan.exposure.co/post-4968471",
    "keptInstead": "https://undpsudan.exposure.co/sudan_2rs_photo_portrait"
+  },
+  {
+   "id": "undpturkiye/sanayiyi-sekillendiren-kadinlarla-daha-yesil-dijital-ve-esit-bir-gelecek-kurmak-muemkuen",
+   "title": "SANAYİYİ ŞEKİLLENDİREN KADINLARLA DAHA YEŞİL, DİJİTAL VE EŞİT BİR GELECEK KURMAK MÜMKÜN!",
+   "url": "https://undpturkiye.exposure.co/sanayiyi-sekillendiren-kadinlarla-daha-yesil-dijital-ve-esit-bir-gelecek-kurmak-muemkuen",
+   "keptInstead": "https://undpturkiye.exposure.co/a-greener-more-digital-and-equal-future-is-possible-with-women-shaping-industry"
   },
   {
    "id": "undpturkiye/ogrenme-sinifin-disina-cikiyor",
