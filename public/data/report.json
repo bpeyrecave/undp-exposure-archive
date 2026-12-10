@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-09T17:59:44+00:00",
+ "updated": "2026-12-10T19:47:24+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2318,
-  "photos": 5431,
+  "stories": 2319,
+  "photos": 5432,
   "fullPhotoSets": 228,
-  "coverOnly": 2090,
-  "duplicatesRemoved": 726,
+  "coverOnly": 2091,
+  "duplicatesRemoved": 727,
   "collectedByHand": 228
  },
  "sites": [
@@ -465,9 +465,9 @@
    "office": "UNDP Planet",
    "url": "https://undp-nature.exposure.co/",
    "status": "ok",
-   "stories": 333,
+   "stories": 335,
    "fullPhotoSets": 50,
-   "coverOnly": 283,
+   "coverOnly": 285,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -4286,6 +4286,12 @@
    "title": "Пастбища Азербайджана",
    "url": "https://undp-climate.exposure.co/post-175286",
    "keptInstead": "https://undp-climate.exposure.co/8e9ef2e894dd80f3f25cc8536f738068"
+  },
+  {
+   "id": "undp-nature/sabiduria-ancestral-renovada",
+   "title": "Sabiduría ancestral renovada",
+   "url": "https://undp-nature.exposure.co/sabiduria-ancestral-renovada",
+   "keptInstead": "https://undp-nature.exposure.co/ancient-wisdom-renewed"
   },
   {
    "id": "undp-nature/plus-que-la-mobilite",
