@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-10T19:47:24+00:00",
+ "updated": "2026-12-11T20:59:49+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2319,
-  "photos": 5432,
+  "stories": 2320,
+  "photos": 5433,
   "fullPhotoSets": 228,
-  "coverOnly": 2091,
-  "duplicatesRemoved": 727,
+  "coverOnly": 2092,
+  "duplicatesRemoved": 728,
   "collectedByHand": 228
  },
  "sites": [
@@ -379,9 +379,9 @@
    "office": "UNDP Ukraine",
    "url": "https://undpukraine.exposure.co/",
    "status": "ok",
-   "stories": 267,
+   "stories": 269,
    "fullPhotoSets": 38,
-   "coverOnly": 229,
+   "coverOnly": 231,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -2294,6 +2294,12 @@
    "title": "#GivingTuesday ETKİNLİĞİ",
    "url": "https://undpturkiye.exposure.co/givingtuesday-1",
    "keptInstead": "https://undpturkiye.exposure.co/givingtuesday"
+  },
+  {
+   "id": "undpukraine/zberehty-svoie-yak-na-zakarpatti-povertaiut-do-zhyttia-davni-tradytsii-vivcharstva-ta-narodni-promysly",
+   "title": "Зберегти своє: як на Закарпатті повертають до життя давні традиції вівчарства та народні промисли",
+   "url": "https://undpukraine.exposure.co/zberehty-svoie-yak-na-zakarpatti-povertaiut-do-zhyttia-davni-tradytsii-vivcharstva-ta-narodni-promysly",
+   "keptInstead": "https://undpukraine.exposure.co/preserving-what-is-ours-how-zakarpattia-is-reviving-ancient-sheepfarming-traditions-and-folk-crafts"
   },
   {
    "id": "undpukraine/inkliuziia-tse-ne-zhalist-yak-pratsiuie-sotsialnyi-prostir-kava-zi-zmistom-na-lvivshchyni",
