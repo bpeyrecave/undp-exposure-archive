@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-11T20:59:49+00:00",
+ "updated": "2026-12-12T19:45:39+00:00",
  "totals": {
   "accounts": 34,
   "stories": 2320,
   "photos": 5433,
   "fullPhotoSets": 228,
   "coverOnly": 2092,
-  "duplicatesRemoved": 728,
+  "duplicatesRemoved": 729,
   "collectedByHand": 228
  },
  "sites": [
@@ -465,9 +465,9 @@
    "office": "UNDP Planet",
    "url": "https://undp-nature.exposure.co/",
    "status": "ok",
-   "stories": 335,
+   "stories": 336,
    "fullPhotoSets": 50,
-   "coverOnly": 285,
+   "coverOnly": 286,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -4292,6 +4292,12 @@
    "title": "Пастбища Азербайджана",
    "url": "https://undp-climate.exposure.co/post-175286",
    "keptInstead": "https://undp-climate.exposure.co/8e9ef2e894dd80f3f25cc8536f738068"
+  },
+  {
+   "id": "undp-nature/de-las-praderas-a-la-accion",
+   "title": "De las praderas a la acción",
+   "url": "https://undp-nature.exposure.co/de-las-praderas-a-la-accion",
+   "keptInstead": "https://undp-nature.exposure.co/meadows-to-movement"
   },
   {
    "id": "undp-nature/sabiduria-ancestral-renovada",

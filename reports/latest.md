@@ -1,13 +1,13 @@
 # Collection report
 
-Updated: 2026-12-11T20:59:49+00:00
+Updated: 2026-12-12T19:45:39+00:00
 
 - Accounts checked: 34
 - Stories in archive: 2320
 - Photos in archive: 5433
 - Stories with their full photo set: 228 (collected by hand: 228)
 - Stories with cover photo only (story page not accessible): 2092
-- Translations / duplicates removed: 728
+- Translations / duplicates removed: 729
 
 ## Accounts
 
@@ -45,7 +45,7 @@ Updated: 2026-12-11T20:59:49+00:00
 | [UNDP Asia and the Pacific](https://undpasiapac.exposure.co/) | ok | 32 | 1 | 31 | 3 | world-tsunami-awareness-day-2025-preparedness-saves-lives: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped.; Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; for-the-love-of-peat-and-peaks: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [PNUD América Latina y el Caribe](https://undplac.exposure.co/) | ok | 114 | 1 | 113 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Climate](https://undp-climate.exposure.co/) | ok | 340 | 0 | 340 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [UNDP Planet](https://undp-nature.exposure.co/) | ok | 335 | 50 | 285 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [UNDP Planet](https://undp-nature.exposure.co/) | ok | 336 | 50 | 286 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Accelerator Labs](https://undpacceleratorlabs.exposure.co/) | ok | 3 | 0 | 3 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 
 ## Translations / duplicates removed
@@ -686,6 +686,7 @@ Updated: 2026-12-11T20:59:49+00:00
 | [Azerbaijani Pastoral](https://undp-climate.exposure.co/azerbaijani-pastoral) | https://undp-climate.exposure.co/8e9ef2e894dd80f3f25cc8536f738068 |
 | [Une Pastorale azéri](https://undp-climate.exposure.co/une-pastorale-azeri) | https://undp-climate.exposure.co/8e9ef2e894dd80f3f25cc8536f738068 |
 | [Пастбища Азербайджана](https://undp-climate.exposure.co/post-175286) | https://undp-climate.exposure.co/8e9ef2e894dd80f3f25cc8536f738068 |
+| [De las praderas a la acción](https://undp-nature.exposure.co/de-las-praderas-a-la-accion) | https://undp-nature.exposure.co/meadows-to-movement |
 | [Sabiduría ancestral renovada](https://undp-nature.exposure.co/sabiduria-ancestral-renovada) | https://undp-nature.exposure.co/ancient-wisdom-renewed |
 | [Plus que la mobilité](https://undp-nature.exposure.co/plus-que-la-mobilite) | https://undp-nature.exposure.co/more-than-mobility |
 | [Más que movilidad](https://undp-nature.exposure.co/mas-que-movilidad) | https://undp-nature.exposure.co/more-than-mobility |
