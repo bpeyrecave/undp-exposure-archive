@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-12T19:45:39+00:00",
+ "updated": "2026-12-13T19:11:40+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2320,
-  "photos": 5433,
+  "stories": 2321,
+  "photos": 5434,
   "fullPhotoSets": 228,
-  "coverOnly": 2092,
+  "coverOnly": 2093,
   "duplicatesRemoved": 729,
   "collectedByHand": 228
  },
@@ -15,9 +15,9 @@
    "office": "UNDP Afghanistan",
    "url": "https://undpafghanistan.exposure.co/",
    "status": "ok",
-   "stories": 55,
+   "stories": 56,
    "fullPhotoSets": 14,
-   "coverOnly": 41,
+   "coverOnly": 42,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
