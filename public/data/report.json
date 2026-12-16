@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T00:28:07+00:00",
+ "updated": "2026-12-16T15:28:54+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2335,
-  "photos": 5442,
+  "stories": 2336,
+  "photos": 5443,
   "fullPhotoSets": 227,
-  "coverOnly": 2108,
+  "coverOnly": 2109,
   "duplicatesRemoved": 717,
   "collectedByHand": 228
  },
@@ -170,9 +170,9 @@
    "office": "PNUD Guatemala",
    "url": "https://pnudguatemala.exposure.co/",
    "status": "ok",
-   "stories": 59,
+   "stories": 60,
    "fullPhotoSets": 7,
-   "coverOnly": 52,
+   "coverOnly": 53,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
