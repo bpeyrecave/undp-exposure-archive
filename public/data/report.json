@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-14T21:00:18+00:00",
+ "updated": "2026-12-16T00:28:07+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2333,
-  "photos": 5440,
+  "stories": 2335,
+  "photos": 5442,
   "fullPhotoSets": 227,
-  "coverOnly": 2106,
+  "coverOnly": 2108,
   "duplicatesRemoved": 717,
   "collectedByHand": 228
  },
@@ -170,9 +170,9 @@
    "office": "PNUD Guatemala",
    "url": "https://pnudguatemala.exposure.co/",
    "status": "ok",
-   "stories": 58,
+   "stories": 59,
    "fullPhotoSets": 7,
-   "coverOnly": 51,
+   "coverOnly": 52,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -350,9 +350,9 @@
    "office": "UNDP Sudan",
    "url": "https://undpsudan.exposure.co/",
    "status": "ok",
-   "stories": 22,
+   "stories": 23,
    "fullPhotoSets": 7,
-   "coverOnly": 15,
+   "coverOnly": 16,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
