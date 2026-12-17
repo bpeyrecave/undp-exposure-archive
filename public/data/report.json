@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-16T15:28:54+00:00",
+ "updated": "2026-12-17T11:02:13+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2336,
-  "photos": 5443,
+  "stories": 2337,
+  "photos": 5444,
   "fullPhotoSets": 227,
-  "coverOnly": 2109,
+  "coverOnly": 2110,
   "duplicatesRemoved": 717,
   "collectedByHand": 228
  },
@@ -97,9 +97,9 @@
    "office": "UNDP China",
    "url": "https://undpinchina.exposure.co/",
    "status": "ok",
-   "stories": 59,
+   "stories": 60,
    "fullPhotoSets": 4,
-   "coverOnly": 55,
+   "coverOnly": 56,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.",
