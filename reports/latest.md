@@ -1,19 +1,19 @@
 # Collection report
 
-Updated: 2026-12-17T11:02:13+00:00
+Updated: 2026-12-18T10:38:43+00:00
 
 - Accounts checked: 34
-- Stories in archive: 2337
-- Photos in archive: 5444
+- Stories in archive: 2339
+- Photos in archive: 5446
 - Stories with their full photo set: 227 (collected by hand: 228)
-- Stories with cover photo only (story page not accessible): 2110
+- Stories with cover photo only (story page not accessible): 2112
 - Translations / duplicates removed: 717
 
 ## Accounts
 
 | Account | Status | Stories | Full photo sets | Cover only | Blocked pages | Notes |
 |---|---|---|---|---|---|---|
-| [UNDP Afghanistan](https://undpafghanistan.exposure.co/) | ok | 56 | 14 | 42 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [UNDP Afghanistan](https://undpafghanistan.exposure.co/) | ok | 58 | 14 | 44 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Arab States](https://undparabic.exposure.co/) | ok | 115 | 17 | 98 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Bangladesh](https://bdundp.exposure.co/) | ok | 4 | 4 | 0 | 0 |  |
 | [UNDP Bhutan](https://undp-bhutan.exposure.co/) | ok | 43 | 3 | 40 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
