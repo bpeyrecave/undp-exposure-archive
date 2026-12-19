@@ -1,6 +1,6 @@
 # Collection report
 
-Updated: 2026-12-18T10:38:43+00:00
+Updated: 2026-12-19T10:08:14+00:00
 
 - Accounts checked: 34
 - Stories in archive: 2339
@@ -701,8 +701,8 @@ Updated: 2026-12-18T10:38:43+00:00
 | [Coracao De Fogo](https://undp-nature.exposure.co/coracao-de-fogo) | https://undp-nature.exposure.co/heart-of-fire |
 | [Juventud Guatemalteca Lidera La Accion Climatica](https://undp-nature.exposure.co/juventud-guatemalteca-lidera-la-accion-climatica) | https://undp-nature.exposure.co/futureproof-farms |
 | [Post 2884641](https://undp-nature.exposure.co/post-2884641) | https://undp-nature.exposure.co/a-fingertip-industry |
-| [Leconomie Protege Du Besoin Au Vietnam](https://undp-nature.exposure.co/leconomie-protege-du-besoin-au-vietnam) | https://undp-nature.exposure.co/waste-not-want-not |
 | [Una Ciudad Libre De Residuos](https://undp-nature.exposure.co/una-ciudad-libre-de-residuos) | https://undp-nature.exposure.co/waste-not-want-not |
+| [Leconomie Protege Du Besoin Au Vietnam](https://undp-nature.exposure.co/leconomie-protege-du-besoin-au-vietnam) | https://undp-nature.exposure.co/waste-not-want-not |
 | [Un Salto Feroz](https://undp-nature.exposure.co/un-salto-feroz) | https://undp-nature.exposure.co/a-giant-leap |
 | [Du Cameroun Au Kirghizistan](https://undp-nature.exposure.co/du-cameroun-au-kirghizistan) | https://undp-nature.exposure.co/from-cameroon-to-kyrgyzstan |
 | [La Fuerza Del Arroz](https://undp-nature.exposure.co/la-fuerza-del-arroz) | https://undp-nature.exposure.co/in-rice-we-trust |
@@ -749,8 +749,8 @@ Updated: 2026-12-18T10:38:43+00:00
 | [Ciclismo Para Todos](https://undp-nature.exposure.co/ciclismo-para-todos) | https://undp-nature.exposure.co/cycling-for-all |
 | [Un Enfoque Revolucionario](https://undp-nature.exposure.co/un-enfoque-revolucionario) | https://undp-nature.exposure.co/a-revolutionary-approach |
 | [Une Approche Revolutionnaire](https://undp-nature.exposure.co/une-approche-revolutionnaire) | https://undp-nature.exposure.co/a-revolutionary-approach |
-| [Changer Des Vies](https://undp-nature.exposure.co/changer-des-vies) | https://undp-nature.exposure.co/changing-lives |
 | [Una Nueva Vida](https://undp-nature.exposure.co/una-nueva-vida) | https://undp-nature.exposure.co/changing-lives |
+| [Changer Des Vies](https://undp-nature.exposure.co/changer-des-vies) | https://undp-nature.exposure.co/changing-lives |
 | [Salvar A Los Rinocerontes](https://undp-nature.exposure.co/salvar-a-los-rinocerontes) | https://undp-nature.exposure.co/results-for-rhinos |
 | [Matokeo Ya Vifaru](https://undp-nature.exposure.co/matokeo-ya-vifaru) | https://undp-nature.exposure.co/results-for-rhinos |
 | [Sauver Les Rhinos](https://undp-nature.exposure.co/sauver-les-rhinos) | https://undp-nature.exposure.co/results-for-rhinos |

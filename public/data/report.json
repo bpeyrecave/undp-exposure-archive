@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T10:38:43+00:00",
+ "updated": "2026-12-19T10:08:14+00:00",
  "totals": {
   "accounts": 34,
   "stories": 2339,
@@ -4383,15 +4383,15 @@
    "keptInstead": "https://undp-nature.exposure.co/a-fingertip-industry"
   },
   {
-   "id": "undp-nature/leconomie-protege-du-besoin-au-vietnam",
-   "title": "Leconomie Protege Du Besoin Au Vietnam",
-   "url": "https://undp-nature.exposure.co/leconomie-protege-du-besoin-au-vietnam",
-   "keptInstead": "https://undp-nature.exposure.co/waste-not-want-not"
-  },
-  {
    "id": "undp-nature/una-ciudad-libre-de-residuos",
    "title": "Una Ciudad Libre De Residuos",
    "url": "https://undp-nature.exposure.co/una-ciudad-libre-de-residuos",
+   "keptInstead": "https://undp-nature.exposure.co/waste-not-want-not"
+  },
+  {
+   "id": "undp-nature/leconomie-protege-du-besoin-au-vietnam",
+   "title": "Leconomie Protege Du Besoin Au Vietnam",
+   "url": "https://undp-nature.exposure.co/leconomie-protege-du-besoin-au-vietnam",
    "keptInstead": "https://undp-nature.exposure.co/waste-not-want-not"
   },
   {
@@ -4671,15 +4671,15 @@
    "keptInstead": "https://undp-nature.exposure.co/a-revolutionary-approach"
   },
   {
-   "id": "undp-nature/changer-des-vies",
-   "title": "Changer Des Vies",
-   "url": "https://undp-nature.exposure.co/changer-des-vies",
-   "keptInstead": "https://undp-nature.exposure.co/changing-lives"
-  },
-  {
    "id": "undp-nature/una-nueva-vida",
    "title": "Una Nueva Vida",
    "url": "https://undp-nature.exposure.co/una-nueva-vida",
+   "keptInstead": "https://undp-nature.exposure.co/changing-lives"
+  },
+  {
+   "id": "undp-nature/changer-des-vies",
+   "title": "Changer Des Vies",
+   "url": "https://undp-nature.exposure.co/changer-des-vies",
    "keptInstead": "https://undp-nature.exposure.co/changing-lives"
   },
   {
