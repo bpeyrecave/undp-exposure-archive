@@ -1,6 +1,6 @@
 # Collection report
 
-Updated: 2026-12-20T10:13:21+00:00
+Updated: 2026-12-21T11:55:26+00:00
 
 - Accounts checked: 34
 - Stories in archive: 2339
@@ -749,8 +749,8 @@ Updated: 2026-12-20T10:13:21+00:00
 | [Ciclismo Para Todos](https://undp-nature.exposure.co/ciclismo-para-todos) | https://undp-nature.exposure.co/cycling-for-all |
 | [Un Enfoque Revolucionario](https://undp-nature.exposure.co/un-enfoque-revolucionario) | https://undp-nature.exposure.co/a-revolutionary-approach |
 | [Une Approche Revolutionnaire](https://undp-nature.exposure.co/une-approche-revolutionnaire) | https://undp-nature.exposure.co/a-revolutionary-approach |
-| [Una Nueva Vida](https://undp-nature.exposure.co/una-nueva-vida) | https://undp-nature.exposure.co/changing-lives |
 | [Changer Des Vies](https://undp-nature.exposure.co/changer-des-vies) | https://undp-nature.exposure.co/changing-lives |
+| [Una Nueva Vida](https://undp-nature.exposure.co/una-nueva-vida) | https://undp-nature.exposure.co/changing-lives |
 | [Salvar A Los Rinocerontes](https://undp-nature.exposure.co/salvar-a-los-rinocerontes) | https://undp-nature.exposure.co/results-for-rhinos |
 | [Matokeo Ya Vifaru](https://undp-nature.exposure.co/matokeo-ya-vifaru) | https://undp-nature.exposure.co/results-for-rhinos |
 | [Sauver Les Rhinos](https://undp-nature.exposure.co/sauver-les-rhinos) | https://undp-nature.exposure.co/results-for-rhinos |
