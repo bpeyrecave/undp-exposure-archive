@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-21T11:55:26+00:00",
+ "updated": "2026-12-22T11:42:45+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2339,
-  "photos": 5446,
+  "stories": 2340,
+  "photos": 5447,
   "fullPhotoSets": 227,
-  "coverOnly": 2112,
+  "coverOnly": 2113,
   "duplicatesRemoved": 717,
   "collectedByHand": 228
  },
@@ -225,9 +225,9 @@
    "office": "UNDP Maldives",
    "url": "https://undpmv.exposure.co/",
    "status": "ok",
-   "stories": 26,
+   "stories": 27,
    "fullPhotoSets": 0,
-   "coverOnly": 26,
+   "coverOnly": 27,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.",
@@ -4383,15 +4383,15 @@
    "keptInstead": "https://undp-nature.exposure.co/a-fingertip-industry"
   },
   {
-   "id": "undp-nature/una-ciudad-libre-de-residuos",
-   "title": "Una Ciudad Libre De Residuos",
-   "url": "https://undp-nature.exposure.co/una-ciudad-libre-de-residuos",
-   "keptInstead": "https://undp-nature.exposure.co/waste-not-want-not"
-  },
-  {
    "id": "undp-nature/leconomie-protege-du-besoin-au-vietnam",
    "title": "Leconomie Protege Du Besoin Au Vietnam",
    "url": "https://undp-nature.exposure.co/leconomie-protege-du-besoin-au-vietnam",
+   "keptInstead": "https://undp-nature.exposure.co/waste-not-want-not"
+  },
+  {
+   "id": "undp-nature/una-ciudad-libre-de-residuos",
+   "title": "Una Ciudad Libre De Residuos",
+   "url": "https://undp-nature.exposure.co/una-ciudad-libre-de-residuos",
    "keptInstead": "https://undp-nature.exposure.co/waste-not-want-not"
   },
   {
@@ -4671,15 +4671,15 @@
    "keptInstead": "https://undp-nature.exposure.co/a-revolutionary-approach"
   },
   {
-   "id": "undp-nature/changer-des-vies",
-   "title": "Changer Des Vies",
-   "url": "https://undp-nature.exposure.co/changer-des-vies",
-   "keptInstead": "https://undp-nature.exposure.co/changing-lives"
-  },
-  {
    "id": "undp-nature/una-nueva-vida",
    "title": "Una Nueva Vida",
    "url": "https://undp-nature.exposure.co/una-nueva-vida",
+   "keptInstead": "https://undp-nature.exposure.co/changing-lives"
+  },
+  {
+   "id": "undp-nature/changer-des-vies",
+   "title": "Changer Des Vies",
+   "url": "https://undp-nature.exposure.co/changer-des-vies",
    "keptInstead": "https://undp-nature.exposure.co/changing-lives"
   },
   {
