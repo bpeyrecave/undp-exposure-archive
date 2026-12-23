@@ -1,13 +1,13 @@
 # Collection report
 
-Updated: 2026-12-22T11:42:45+00:00
+Updated: 2026-12-23T11:33:26+00:00
 
 - Accounts checked: 34
-- Stories in archive: 2340
-- Photos in archive: 5447
+- Stories in archive: 2341
+- Photos in archive: 5448
 - Stories with their full photo set: 227 (collected by hand: 228)
-- Stories with cover photo only (story page not accessible): 2113
-- Translations / duplicates removed: 717
+- Stories with cover photo only (story page not accessible): 2114
+- Translations / duplicates removed: 718
 
 ## Accounts
 
@@ -39,7 +39,7 @@ Updated: 2026-12-22T11:42:45+00:00
 | [UNDP Sri Lanka](https://undpsrilanka.exposure.co/) | ok | 244 | 23 | 221 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Sudan](https://undpsudan.exposure.co/) | ok | 23 | 7 | 16 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Türkiye](https://undpturkiye.exposure.co/) | ok | 236 | 4 | 232 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [UNDP Ukraine](https://undpukraine.exposure.co/) | ok | 269 | 38 | 231 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [UNDP Ukraine](https://undpukraine.exposure.co/) | ok | 271 | 38 | 233 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Yemen](https://undpyemen.exposure.co/) | ok | 95 | 2 | 93 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; yemeni-grapes-ar: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [UNDP Zambia](https://undpinzambia.exposure.co/) | ok | 31 | 8 | 23 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Asia and the Pacific](https://undpasiapac.exposure.co/) | ok | 32 | 1 | 31 | 3 | world-tsunami-awareness-day-2025-preparedness-saves-lives: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped.; Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; for-the-love-of-peat-and-peaks: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
@@ -345,6 +345,7 @@ Updated: 2026-12-22T11:42:45+00:00
 | [Gercek Hazineyi Korumak](https://undpturkiye.exposure.co/gercek-hazineyi-korumak) | https://undpturkiye.exposure.co/guarding-the-real-treasure |
 | [Iyimserligi Suerduermek Bir Entegrasyon Oeykuesue](https://undpturkiye.exposure.co/iyimserligi-suerduermek-bir-entegrasyon-oeykuesue) | https://undpturkiye.exposure.co/holding-optimism-a-story-of-integration |
 | [Givingtuesday](https://undpturkiye.exposure.co/givingtuesday) | https://undpturkiye.exposure.co/givingtuesday-1 |
+| [Kokhannia Dovzhynoiu V Zhyttia Istoriia Viddanosti Odne Odnomu Ta Ridnomu Domu](https://undpukraine.exposure.co/kokhannia-dovzhynoiu-v-zhyttia-istoriia-viddanosti-odne-odnomu-ta-ridnomu-domu) | https://undpukraine.exposure.co/a-lifetime-of-love-a-story-of-devotion-to-one-another-and-to-home |
 | [Zberehty Svoie Yak Na Zakarpatti Povertaiut Do Zhyttia Davni Tradytsii Vivcharstva Ta Narodni Promysly](https://undpukraine.exposure.co/zberehty-svoie-yak-na-zakarpatti-povertaiut-do-zhyttia-davni-tradytsii-vivcharstva-ta-narodni-promysly) | https://undpukraine.exposure.co/preserving-what-is-ours-how-zakarpattia-is-reviving-ancient-sheepfarming-traditions-and-folk-crafts |
 | [Inkliuziia Tse Ne Zhalist Yak Pratsiuie Sotsialnyi Prostir Kava Zi Zmistom Na Lvivshchyni](https://undpukraine.exposure.co/inkliuziia-tse-ne-zhalist-yak-pratsiuie-sotsialnyi-prostir-kava-zi-zmistom-na-lvivshchyni) | https://undpukraine.exposure.co/inclusion-is-not-pity-inside-coffee-with-meaning-social-cafe-in-lviv-oblast-ukraine |
 | [U Paliatyvnii Medytsyni Chasto Bilshe Zhyttia Nizh Mozhna Uiavyty](https://undpukraine.exposure.co/u-paliatyvnii-medytsyni-chasto-bilshe-zhyttia-nizh-mozhna-uiavyty) | https://undpukraine.exposure.co/there-s-often-more-life-in-palliative-medicine-than-one-might-imagine |

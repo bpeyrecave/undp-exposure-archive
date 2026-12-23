@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-22T11:42:45+00:00",
+ "updated": "2026-12-23T11:33:26+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2340,
-  "photos": 5447,
+  "stories": 2341,
+  "photos": 5448,
   "fullPhotoSets": 227,
-  "coverOnly": 2113,
-  "duplicatesRemoved": 717,
+  "coverOnly": 2114,
+  "duplicatesRemoved": 718,
   "collectedByHand": 228
  },
  "sites": [
@@ -378,9 +378,9 @@
    "office": "UNDP Ukraine",
    "url": "https://undpukraine.exposure.co/",
    "status": "ok",
-   "stories": 269,
+   "stories": 271,
    "fullPhotoSets": 38,
-   "coverOnly": 231,
+   "coverOnly": 233,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
@@ -2245,6 +2245,12 @@
    "title": "Givingtuesday",
    "url": "https://undpturkiye.exposure.co/givingtuesday",
    "keptInstead": "https://undpturkiye.exposure.co/givingtuesday-1"
+  },
+  {
+   "id": "undpukraine/kokhannia-dovzhynoiu-v-zhyttia-istoriia-viddanosti-odne-odnomu-ta-ridnomu-domu",
+   "title": "Kokhannia Dovzhynoiu V Zhyttia Istoriia Viddanosti Odne Odnomu Ta Ridnomu Domu",
+   "url": "https://undpukraine.exposure.co/kokhannia-dovzhynoiu-v-zhyttia-istoriia-viddanosti-odne-odnomu-ta-ridnomu-domu",
+   "keptInstead": "https://undpukraine.exposure.co/a-lifetime-of-love-a-story-of-devotion-to-one-another-and-to-home"
   },
   {
    "id": "undpukraine/zberehty-svoie-yak-na-zakarpatti-povertaiut-do-zhyttia-davni-tradytsii-vivcharstva-ta-narodni-promysly",
