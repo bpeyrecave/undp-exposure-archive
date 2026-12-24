@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T11:33:26+00:00",
+ "updated": "2026-12-24T11:35:24+00:00",
  "totals": {
   "accounts": 34,
   "stories": 2341,
@@ -46,7 +46,7 @@
    "stories": 4,
    "fullPhotoSets": 4,
    "coverOnly": 0,
-   "blockedPages": 0,
+   "blockedPages": 1,
    "notes": [],
    "manual": 4
   },
@@ -4389,15 +4389,15 @@
    "keptInstead": "https://undp-nature.exposure.co/a-fingertip-industry"
   },
   {
-   "id": "undp-nature/leconomie-protege-du-besoin-au-vietnam",
-   "title": "Leconomie Protege Du Besoin Au Vietnam",
-   "url": "https://undp-nature.exposure.co/leconomie-protege-du-besoin-au-vietnam",
-   "keptInstead": "https://undp-nature.exposure.co/waste-not-want-not"
-  },
-  {
    "id": "undp-nature/una-ciudad-libre-de-residuos",
    "title": "Una Ciudad Libre De Residuos",
    "url": "https://undp-nature.exposure.co/una-ciudad-libre-de-residuos",
+   "keptInstead": "https://undp-nature.exposure.co/waste-not-want-not"
+  },
+  {
+   "id": "undp-nature/leconomie-protege-du-besoin-au-vietnam",
+   "title": "Leconomie Protege Du Besoin Au Vietnam",
+   "url": "https://undp-nature.exposure.co/leconomie-protege-du-besoin-au-vietnam",
    "keptInstead": "https://undp-nature.exposure.co/waste-not-want-not"
   },
   {
