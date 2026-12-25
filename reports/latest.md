@@ -1,6 +1,6 @@
 # Collection report
 
-Updated: 2026-12-24T11:35:24+00:00
+Updated: 2026-12-25T11:37:13+00:00
 
 - Accounts checked: 34
 - Stories in archive: 2341
@@ -15,7 +15,7 @@ Updated: 2026-12-24T11:35:24+00:00
 |---|---|---|---|---|---|---|
 | [UNDP Afghanistan](https://undpafghanistan.exposure.co/) | ok | 58 | 14 | 44 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Arab States](https://undparabic.exposure.co/) | ok | 115 | 17 | 98 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [UNDP Bangladesh](https://bdundp.exposure.co/) | ok | 4 | 4 | 0 | 1 |  |
+| [UNDP Bangladesh](https://bdundp.exposure.co/) | ok | 4 | 4 | 0 | 0 |  |
 | [UNDP Bhutan](https://undp-bhutan.exposure.co/) | ok | 43 | 3 | 40 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [PNUD Bolivia](https://pnudbolivia.exposure.co/) | ok | 40 | 4 | 36 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Cambodia](https://undpcambodia.exposure.co/) | ok | 59 | 0 | 59 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; nbsp-1: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
@@ -702,8 +702,8 @@ Updated: 2026-12-24T11:35:24+00:00
 | [Coracao De Fogo](https://undp-nature.exposure.co/coracao-de-fogo) | https://undp-nature.exposure.co/heart-of-fire |
 | [Juventud Guatemalteca Lidera La Accion Climatica](https://undp-nature.exposure.co/juventud-guatemalteca-lidera-la-accion-climatica) | https://undp-nature.exposure.co/futureproof-farms |
 | [Post 2884641](https://undp-nature.exposure.co/post-2884641) | https://undp-nature.exposure.co/a-fingertip-industry |
-| [Una Ciudad Libre De Residuos](https://undp-nature.exposure.co/una-ciudad-libre-de-residuos) | https://undp-nature.exposure.co/waste-not-want-not |
 | [Leconomie Protege Du Besoin Au Vietnam](https://undp-nature.exposure.co/leconomie-protege-du-besoin-au-vietnam) | https://undp-nature.exposure.co/waste-not-want-not |
+| [Una Ciudad Libre De Residuos](https://undp-nature.exposure.co/una-ciudad-libre-de-residuos) | https://undp-nature.exposure.co/waste-not-want-not |
 | [Un Salto Feroz](https://undp-nature.exposure.co/un-salto-feroz) | https://undp-nature.exposure.co/a-giant-leap |
 | [Du Cameroun Au Kirghizistan](https://undp-nature.exposure.co/du-cameroun-au-kirghizistan) | https://undp-nature.exposure.co/from-cameroon-to-kyrgyzstan |
 | [La Fuerza Del Arroz](https://undp-nature.exposure.co/la-fuerza-del-arroz) | https://undp-nature.exposure.co/in-rice-we-trust |
