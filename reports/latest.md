@@ -1,6 +1,6 @@
 # Collection report
 
-Updated: 2026-12-27T11:14:13+00:00
+Updated: 2026-12-28T13:15:36+00:00
 
 - Accounts checked: 34
 - Stories in archive: 2341
@@ -702,8 +702,8 @@ Updated: 2026-12-27T11:14:13+00:00
 | [Coracao De Fogo](https://undp-nature.exposure.co/coracao-de-fogo) | https://undp-nature.exposure.co/heart-of-fire |
 | [Juventud Guatemalteca Lidera La Accion Climatica](https://undp-nature.exposure.co/juventud-guatemalteca-lidera-la-accion-climatica) | https://undp-nature.exposure.co/futureproof-farms |
 | [Post 2884641](https://undp-nature.exposure.co/post-2884641) | https://undp-nature.exposure.co/a-fingertip-industry |
-| [Leconomie Protege Du Besoin Au Vietnam](https://undp-nature.exposure.co/leconomie-protege-du-besoin-au-vietnam) | https://undp-nature.exposure.co/waste-not-want-not |
 | [Una Ciudad Libre De Residuos](https://undp-nature.exposure.co/una-ciudad-libre-de-residuos) | https://undp-nature.exposure.co/waste-not-want-not |
+| [Leconomie Protege Du Besoin Au Vietnam](https://undp-nature.exposure.co/leconomie-protege-du-besoin-au-vietnam) | https://undp-nature.exposure.co/waste-not-want-not |
 | [Un Salto Feroz](https://undp-nature.exposure.co/un-salto-feroz) | https://undp-nature.exposure.co/a-giant-leap |
 | [Du Cameroun Au Kirghizistan](https://undp-nature.exposure.co/du-cameroun-au-kirghizistan) | https://undp-nature.exposure.co/from-cameroon-to-kyrgyzstan |
 | [La Fuerza Del Arroz](https://undp-nature.exposure.co/la-fuerza-del-arroz) | https://undp-nature.exposure.co/in-rice-we-trust |
