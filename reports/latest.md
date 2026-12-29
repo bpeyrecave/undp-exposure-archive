@@ -1,12 +1,12 @@
 # Collection report
 
-Updated: 2026-12-28T13:15:36+00:00
+Updated: 2026-12-29T12:40:29+00:00
 
 - Accounts checked: 34
-- Stories in archive: 2341
-- Photos in archive: 5448
+- Stories in archive: 2344
+- Photos in archive: 5451
 - Stories with their full photo set: 227 (collected by hand: 228)
-- Stories with cover photo only (story page not accessible): 2114
+- Stories with cover photo only (story page not accessible): 2117
 - Translations / duplicates removed: 718
 
 ## Accounts
@@ -24,7 +24,7 @@ Updated: 2026-12-28T13:15:36+00:00
 | [UNDP Djibouti](https://undpdjibouti.exposure.co/) | ok | 4 | 0 | 4 | 3 | women-real-drivers-of-resilience-and-economic-recovery: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped.; les-femmes-moteurs-de-la-resilience-et-du-relevement-economique: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped.; Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [PNUD El Salvador](https://pnudsv.exposure.co/) | ok | 7 | 2 | 5 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Europe and Central Asia](https://undpeurasia.exposure.co/) | ok | 81 | 3 | 78 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [PNUD Guatemala](https://pnudguatemala.exposure.co/) | ok | 60 | 7 | 53 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [PNUD Guatemala](https://pnudguatemala.exposure.co/) | ok | 63 | 7 | 56 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP India](https://undp-india.exposure.co/) | ok | 32 | 0 | 32 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; breaking-free-women-champions-end-manual-scavenging: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [UNDP Kazakhstan](https://undpkaz.exposure.co/) | ok | 65 | 0 | 65 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Kosovo](https://undpkosovo.exposure.co/) | ok | 143 | 7 | 136 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
@@ -702,8 +702,8 @@ Updated: 2026-12-28T13:15:36+00:00
 | [Coracao De Fogo](https://undp-nature.exposure.co/coracao-de-fogo) | https://undp-nature.exposure.co/heart-of-fire |
 | [Juventud Guatemalteca Lidera La Accion Climatica](https://undp-nature.exposure.co/juventud-guatemalteca-lidera-la-accion-climatica) | https://undp-nature.exposure.co/futureproof-farms |
 | [Post 2884641](https://undp-nature.exposure.co/post-2884641) | https://undp-nature.exposure.co/a-fingertip-industry |
-| [Una Ciudad Libre De Residuos](https://undp-nature.exposure.co/una-ciudad-libre-de-residuos) | https://undp-nature.exposure.co/waste-not-want-not |
 | [Leconomie Protege Du Besoin Au Vietnam](https://undp-nature.exposure.co/leconomie-protege-du-besoin-au-vietnam) | https://undp-nature.exposure.co/waste-not-want-not |
+| [Una Ciudad Libre De Residuos](https://undp-nature.exposure.co/una-ciudad-libre-de-residuos) | https://undp-nature.exposure.co/waste-not-want-not |
 | [Un Salto Feroz](https://undp-nature.exposure.co/un-salto-feroz) | https://undp-nature.exposure.co/a-giant-leap |
 | [Du Cameroun Au Kirghizistan](https://undp-nature.exposure.co/du-cameroun-au-kirghizistan) | https://undp-nature.exposure.co/from-cameroon-to-kyrgyzstan |
 | [La Fuerza Del Arroz](https://undp-nature.exposure.co/la-fuerza-del-arroz) | https://undp-nature.exposure.co/in-rice-we-trust |
@@ -750,8 +750,8 @@ Updated: 2026-12-28T13:15:36+00:00
 | [Ciclismo Para Todos](https://undp-nature.exposure.co/ciclismo-para-todos) | https://undp-nature.exposure.co/cycling-for-all |
 | [Un Enfoque Revolucionario](https://undp-nature.exposure.co/un-enfoque-revolucionario) | https://undp-nature.exposure.co/a-revolutionary-approach |
 | [Une Approche Revolutionnaire](https://undp-nature.exposure.co/une-approche-revolutionnaire) | https://undp-nature.exposure.co/a-revolutionary-approach |
-| [Una Nueva Vida](https://undp-nature.exposure.co/una-nueva-vida) | https://undp-nature.exposure.co/changing-lives |
 | [Changer Des Vies](https://undp-nature.exposure.co/changer-des-vies) | https://undp-nature.exposure.co/changing-lives |
+| [Una Nueva Vida](https://undp-nature.exposure.co/una-nueva-vida) | https://undp-nature.exposure.co/changing-lives |
 | [Salvar A Los Rinocerontes](https://undp-nature.exposure.co/salvar-a-los-rinocerontes) | https://undp-nature.exposure.co/results-for-rhinos |
 | [Matokeo Ya Vifaru](https://undp-nature.exposure.co/matokeo-ya-vifaru) | https://undp-nature.exposure.co/results-for-rhinos |
 | [Sauver Les Rhinos](https://undp-nature.exposure.co/sauver-les-rhinos) | https://undp-nature.exposure.co/results-for-rhinos |
