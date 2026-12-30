@@ -1,12 +1,12 @@
 # Collection report
 
-Updated: 2026-12-29T12:40:29+00:00
+Updated: 2026-12-30T11:57:59+00:00
 
 - Accounts checked: 34
-- Stories in archive: 2344
-- Photos in archive: 5451
+- Stories in archive: 2346
+- Photos in archive: 5453
 - Stories with their full photo set: 227 (collected by hand: 228)
-- Stories with cover photo only (story page not accessible): 2117
+- Stories with cover photo only (story page not accessible): 2119
 - Translations / duplicates removed: 718
 
 ## Accounts
@@ -24,7 +24,7 @@ Updated: 2026-12-29T12:40:29+00:00
 | [UNDP Djibouti](https://undpdjibouti.exposure.co/) | ok | 4 | 0 | 4 | 3 | women-real-drivers-of-resilience-and-economic-recovery: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped.; les-femmes-moteurs-de-la-resilience-et-du-relevement-economique: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped.; Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [PNUD El Salvador](https://pnudsv.exposure.co/) | ok | 7 | 2 | 5 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Europe and Central Asia](https://undpeurasia.exposure.co/) | ok | 81 | 3 | 78 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [PNUD Guatemala](https://pnudguatemala.exposure.co/) | ok | 63 | 7 | 56 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [PNUD Guatemala](https://pnudguatemala.exposure.co/) | ok | 64 | 7 | 57 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP India](https://undp-india.exposure.co/) | ok | 32 | 0 | 32 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; breaking-free-women-champions-end-manual-scavenging: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [UNDP Kazakhstan](https://undpkaz.exposure.co/) | ok | 65 | 0 | 65 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Kosovo](https://undpkosovo.exposure.co/) | ok | 143 | 7 | 136 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
@@ -33,7 +33,7 @@ Updated: 2026-12-29T12:40:29+00:00
 | [UNDP Mauritius & Seychelles](https://undpmauritiusandseychelles.exposure.co/) | ok | 7 | 1 | 6 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Moldova](https://undpmoldova.exposure.co/) | ok | 118 | 7 | 111 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Nepal](https://undpnepal.exposure.co/) | ok | 58 | 1 | 57 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [UNDP Pakistan](https://undp-pakistan.exposure.co/) | ok | 86 | 4 | 82 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [UNDP Pakistan](https://undp-pakistan.exposure.co/) | ok | 87 | 4 | 83 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [PNUD Perú](https://pnudperu.exposure.co/) | no public stories | 0 | 0 | 0 | 0 | The site's sitemap lists no stories (they may be unlisted, reachable only by direct link). |
 | [UNDP South Sudan](https://undpsouthsudan.exposure.co/) | ok | 13 | 0 | 13 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; wrestlers-use-their-passion-for-the-sport-to-promote-peace-this-national-unity-day: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [UNDP Sri Lanka](https://undpsrilanka.exposure.co/) | ok | 244 | 23 | 221 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
