@@ -1,12 +1,12 @@
 # Collection report
 
-Updated: 2026-12-30T11:57:59+00:00
+Updated: 2026-12-31T12:25:58+00:00
 
 - Accounts checked: 34
-- Stories in archive: 2346
-- Photos in archive: 5453
+- Stories in archive: 2347
+- Photos in archive: 5454
 - Stories with their full photo set: 227 (collected by hand: 228)
-- Stories with cover photo only (story page not accessible): 2119
+- Stories with cover photo only (story page not accessible): 2120
 - Translations / duplicates removed: 718
 
 ## Accounts
@@ -23,7 +23,7 @@ Updated: 2026-12-30T11:57:59+00:00
 | [PNUD Colombia](https://pnudcolombia.exposure.co/) | ok | 239 | 15 | 224 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP Djibouti](https://undpdjibouti.exposure.co/) | ok | 4 | 0 | 4 | 3 | women-real-drivers-of-resilience-and-economic-recovery: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped.; les-femmes-moteurs-de-la-resilience-et-du-relevement-economique: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped.; Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [PNUD El Salvador](https://pnudsv.exposure.co/) | ok | 7 | 2 | 5 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
-| [UNDP Europe and Central Asia](https://undpeurasia.exposure.co/) | ok | 81 | 3 | 78 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
+| [UNDP Europe and Central Asia](https://undpeurasia.exposure.co/) | ok | 82 | 3 | 79 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [PNUD Guatemala](https://pnudguatemala.exposure.co/) | ok | 64 | 7 | 57 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |
 | [UNDP India](https://undp-india.exposure.co/) | ok | 32 | 0 | 32 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts.; breaking-free-women-champions-end-manual-scavenging: cover photo missing on Exposure (HTTP Error 404: Not Found), skipped. |
 | [UNDP Kazakhstan](https://undpkaz.exposure.co/) | ok | 65 | 0 | 65 | 3 | Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts. |

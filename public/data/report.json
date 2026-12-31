@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T11:57:59+00:00",
+ "updated": "2026-12-31T12:25:58+00:00",
  "totals": {
   "accounts": 34,
-  "stories": 2346,
-  "photos": 5453,
+  "stories": 2347,
+  "photos": 5454,
   "fullPhotoSets": 227,
-  "coverOnly": 2119,
+  "coverOnly": 2120,
   "duplicatesRemoved": 718,
   "collectedByHand": 228
  },
@@ -156,9 +156,9 @@
    "office": "UNDP Europe and Central Asia",
    "url": "https://undpeurasia.exposure.co/",
    "status": "ok",
-   "stories": 81,
+   "stories": 82,
    "fullPhotoSets": 3,
-   "coverOnly": 78,
+   "coverOnly": 79,
    "blockedPages": 3,
    "notes": [
     "Story pages blocked for automated access (HTTP 403); stopped trying after 3 attempts."
