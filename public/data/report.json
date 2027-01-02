@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T12:55:35+00:00",
+ "updated": "2027-01-02T11:34:16+00:00",
  "totals": {
   "accounts": 34,
   "stories": 2347,
@@ -4677,15 +4677,15 @@
    "keptInstead": "https://undp-nature.exposure.co/a-revolutionary-approach"
   },
   {
-   "id": "undp-nature/changer-des-vies",
-   "title": "Changer Des Vies",
-   "url": "https://undp-nature.exposure.co/changer-des-vies",
-   "keptInstead": "https://undp-nature.exposure.co/changing-lives"
-  },
-  {
    "id": "undp-nature/una-nueva-vida",
    "title": "Una Nueva Vida",
    "url": "https://undp-nature.exposure.co/una-nueva-vida",
+   "keptInstead": "https://undp-nature.exposure.co/changing-lives"
+  },
+  {
+   "id": "undp-nature/changer-des-vies",
+   "title": "Changer Des Vies",
+   "url": "https://undp-nature.exposure.co/changer-des-vies",
    "keptInstead": "https://undp-nature.exposure.co/changing-lives"
   },
   {
